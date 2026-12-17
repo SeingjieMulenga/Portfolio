@@ -6,6 +6,7 @@ const GITHUB_PROFILE_URL = 'https://github.com/SeingjieMulenga';
 const LINKEDIN_PROFILE_URL = 'https://www.linkedin.com/in/senjie-mulenga';
 const BUSINESS_SITE_URL = 'https://quabid-e-company.onrender.com/';
 const CONTACT_EMAIL_TO = 'mulengaseingjie@gmail.com';
+const CV_FILE_URL = ''; // Set to your CV PDF filename once uploaded (e.g. 'Mulenga_Seingjie_CV.pdf')
 
 // Match each entry to the order of your .project-card elements in index.html
 const PROJECT_LINKS = [
@@ -129,14 +130,35 @@ if (linkedinSocialIcon) {
   });
 }
 
-// 4. About section buttons ("Download CV", "Contact", and optional business link)
-const aboutButtons = document.querySelectorAll('#about .btn-group .btn');
-aboutButtons.forEach((btn) => {
+// 4. Home hero buttons ("Download CV" and "Contact")
+const homeButtons = document.querySelectorAll('.Home .btn-group .btn, #Home .btn-group .btn');
+homeButtons.forEach((btn) => {
   const label = btn.textContent.trim().toLowerCase();
 
   if (label.includes('contact')) {
+    btn.style.cursor = 'pointer';
     btn.addEventListener('click', () => {
       document.querySelector('#contact')?.scrollIntoView({ behavior: 'smooth' });
+    });
+  } else if (label.includes('cv') || label.includes('download')) {
+    btn.style.cursor = 'pointer';
+    btn.addEventListener('click', () => {
+      if (CV_FILE_URL) {
+        const link = document.createElement('a');
+        link.href = CV_FILE_URL;
+        link.download = CV_FILE_URL.split('/').pop() || 'Mulenga_Seingjie_CV.pdf';
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+      } else {
+        openPortfolioModal({
+          badge: 'Curriculum Vitae',
+          title: 'CV Download Coming Soon',
+          message: 'My CV is being finalized for download. Feel free to reach out through the Contact form below or visit Quabid e-Company.',
+          actionText: 'Visit Quabid e-Company',
+          actionUrl: BUSINESS_SITE_URL
+        });
+      }
     });
   }
 });
