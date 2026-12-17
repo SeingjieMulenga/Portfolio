@@ -6,9 +6,8 @@ const GITHUB_PROFILE_URL = 'https://github.com/SeingjieMulenga';
 const LINKEDIN_PROFILE_URL = 'https://www.linkedin.com/in/senjie-mulenga';
 const BUSINESS_SITE_URL = 'https://quabid-e-company.onrender.com/';
 const CONTACT_EMAIL_TO = 'mulengaseingjie@gmail.com';
-const CV_FILE_URL = ''; // Set to your CV PDF filename once uploaded (e.g. 'Mulenga_Seingjie_CV.pdf')
+const CV_FILE_URL = ''; //PDF name
 
-// Match each entry to the order of your .project-card elements in index.html
 const PROJECT_LINKS = [
   {
     liveDemo: '',
@@ -197,7 +196,7 @@ projectCards.forEach((card, index) => {
   });
 });
 
-// 6. Contact Me form validation + mailto launch
+// 6. Contact Me form validation and mail_to launch
 const nameInput = document.querySelector('#contact-name');
 const emailInput = document.querySelector('#contact-email');
 const messageInput = document.querySelector('#contact-message');
