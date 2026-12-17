@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <a href="#" class="logo"><span>Mulenga Seingjie</span></a>
+
+        <ul class="nav-links">
+            <li><a href="#Home">Home</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <i class="fa-duotone fa-solid fa-bars" id="menu-icon"></i>
+
+        <button class="visit-btn">Visit Github</button>
+    </header>
+
+
+
+<!-- Home SECTION -->
+    <section id="Home" class="Home">
+        <div class="Home-container">
+            <img src="Profile.jpg" alt="">
+
+            <div class="info-box">
+
+                <div class="text">
+                    <h3>Hi, I'm</h3>
+                    <h1>Mulenga Seingjie</h1>
+                    <span>Software Developer</span>
+                </div>
+
+                <div class="btn-group">
+                    <div class="btn">Download CV</div>
+                    <div class="btn">Contact</div>
+                </div>
+
+                <div class="socials">
+                    <i class="fa-brands fa-github"></i>
+                    <i class="fa-brands fa-linkedin"></i>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+
+<!--EXPERIENCE SECTION -->
+    <section id="experience" class="experience">
+
+        <h2 class="section-title">Experience</h2>
+
+        <div class="experience-info">
+
+            <div class="grid">
+                <div class="grid-card">
+                    <i class="fa-solid fa-computer"></i>
+                    <span>App Developement</span>
+                    <h3>1 Years</h3>
+                    <p>Specialised in C++, Java and Python for Mobile App Development.</p>
+                </div>
+
+                <div class="grid-card">
+                    <i class="fa-solid fa-code"></i>
+                    <span>Web Development</span>
+                    <h3>1 Year</h3>
+                    <p>I build websites from frontend - working with frontend tools such as HTML, CSS, JavaScript & React to Backend - working with tools such as SQL/Databases, PHP, Python, Node.js</p>
+                </div>
+
+                <div class="grid-card">
+                    <i class="fa-solid fa-palette"></i>
+                    <span>Graphic Design</span>
+                    <h3>3 Years</h3>
+                    <p>I have skills in graphic design from Business logos, flyers and posters to Social media posts designs, business cards, banners, Menus, Wedding invitation cards and many more using top designing tools such as Inkscape, Adobe Photoshop & Illustrator and likes.</p>
+                </div>
+                
+                <div class="grid-card">
+                    <i class="fa-brands fa-windows"></i>
+                    <span>Other Skills</span>
+                    <h3>5 Years</h3>
+                    <p>Proficient in Microsoft Office Suite (Word, Excel, PowerPoint).</p>
+                </div>
+            </div>
+
+            <img src="Profile.jpg" alt="">
+        </div>
+    </section>
+
+
+
+<!--PROJECTS SECTION -->
+    <section id="projects" class="projects">
+
+        <h2 class="section-title">Recent Projects</h2>
+
+        <div class="projects-grid">
+
+            <div class="project-card">
+                <img src="Bible Quiz.png" alt="">
+                <h3>Bible Quiz App</h3>
+                <p>A fully functional Java desktop and mobile application using JavaFX for the UI.</p>
+                <div class="btn-group">
+                    <div class="btn">Live Demo</div>
+                    <div class="btn">Github Repo</div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="System1.jpg" alt="">
+                <h3>CO Detection and Auto Intevention System</h3>
+                <p>It was part of my final Year Project at The Copperbelt University in my pursue for the Bachelor's Degree in Computer Engineering.</p>
+                <div class="btn-group">
+                    <div class="btn">Live Demo</div>
+                    <div class="btn">Github Repo</div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="Logo.jpg" alt="">
+                <h3>Business Logo Design Sample</h3>
+                <p>A fully designed business logo using Adobe Illustrator and Adobe Photoshop.</p>
+                <div class="btn-group">
+                    <div class="btn">Live Demo</div>
+                    <div class="btn">Github Repo</div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+    <div class="input-box">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="contact-subtitle">
+        Have a project, collaboration, or inquiry? Send a message <br>or visit
+        <a href="https://quabid-e-company.onrender.com/" target="_blank" rel="noopener noreferrer">Quabid e-Company</a>.
+        </p>
+
+        <div class="input">
+        <input type="text" id="contact-name" placeholder="Your Name" required />
+        <i class="fa-solid fa-user"></i>
+        </div>
+
+        <div class="input">
+        <input type="email" id="contact-email" placeholder="example@gmail.com" required />
+        <i class="fa-solid fa-envelope"></i>
+        </div>
+
+        <div class="input textarea-wrap">
+            <textarea id="contact-message" rows="3" placeholder="Tell me about your project or question..."></textarea>
+        </div>
+
+        <div class="btn-group">
+        <button type="button" class="btn" id="contact-submit-btn">Send Message</button>
+        </div>
+
+        <p id="contact-status" class="contact-status" aria-live="polite"></p>
+    </div>
+    </section>
+
+
+    <footer>
+
+        <ul>
+            <li>
+                <a href="#Home">Home</a>
+            </li>
+             <li>
+                <a href="#experience">Experience</a>
+            </li>
+             <li>
+                <a href="#projects">Projects</a>
+            </li>
+             <li>
+                <a href="#contact">Contact</a>
+            </li>
+        </ul>
+
+        <p class="copyright">@ All Rights Reserved | Mulenga Seingjie</p>
+    </footer>
+
+
+    <!-- Custom Portfolio Modal -->
+  <div id="portfolio-modal" class="modal-backdrop" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-badge" id="modal-badge">Project Update</div>
+      <h3 id="modal-title">Live Demo Coming Soon</h3>
+      <p id="modal-message"></p>
+      <div class="modal-actions">
+        <a id="modal-action-link" href="#" target="_blank" rel="noopener noreferrer" class="modal-btn modal-btn-primary" style="display: none;">Open Link</a>
+        <button type="button" id="modal-close-btn" class="modal-btn modal-btn-secondary">Got it</button>
+      </div>
+    </div>
+  </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
